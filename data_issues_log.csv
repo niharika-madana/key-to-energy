@@ -1,0 +1,14 @@
+id,severity,columns,dates,finding,evidence,proposed_action,status
+1,CRITICAL,ttf_m1_close; ttf_cal1_close,all,TTF close in row t is the settlement of day t-1 (open/high/low are correctly dated),Close inside same-day high-low range: 72% (M+1) / 54% (Cal+1) as given vs 99.8% / 96.3% when shifted back one day; same-day return corr with DE power 0.12 as given vs 0.77 shifted,Ask KtE to confirm; if confirmed use ttf_*_close.shift(-1) as day-t settlement; confirm convention of the 2026 test file,open
+2,HIGH,load_de,2025-09-08; 2025-09-11,Implausible German load 87.4 / 88.7 GW (September),Next-highest day is 66.6 GW (Jan 2021 cold spell); Sept typical ~55 GW,Set to NaN and interpolate; report to KtE,open
+3,HIGH,nuclear_fr,2023-07-25; 2024-10-14,Implausible French nuclear 2.9 / 4.0 GW,Next-lowest day 22.4 GW,Set to NaN and interpolate; report to KtE,closed
+4,MEDIUM,ttf_day_ahead,2022-12-19 to 2022-12-29,TTF day-ahead 115-140 EUR/MWh while PSV DA 72-110 and TTF M+1 80-115,PSV normally trades ~2 EUR above TTF; here TTF DA is up to 56 EUR above PSV,Verify with KtE / external source before using,closed
+5,MEDIUM,jkm_m1,around 15th-19th of month,JKM front-month roll jumps (e.g. -85% on 2021-01-18),Big moves cluster on JKM roll dates mid-month,Compute returns excluding roll days or build a roll-adjusted series,under consideration
+6,MEDIUM,de_power_m1_close; ttf_m1_close; *_cal1_close,first trading day of month / year,Contract roll jumps (not real returns),"DE power M+1 |return| 5.3% on first day of month vs 3.6% other days; Cal+1 rolls: TTF -77% (2022-01-03), DE power -60% (2021-12-30)",Flag roll days; exclude from return stats or roll-adjust; ask KtE which contract is the D+h target across a roll,open
+7,MEDIUM,russia_pipeline,from 2025-01-02,Structural break: flow ~0 after transit end,Zero in 2025 (2 non-zero days),Drop as model feature (no variation in test or 2026 data),under consideration
+8,LOW,hydro_scandi; hydro_alpine,weekly,Weekly series updates Monday then is revised Tuesday,e.g. 2023-03-06 48.33 then 2023-03-07 48.13,Use Tuesday value / analyse weekly; lag appropriately,open
+9,LOW,ntc_*; hydro_*; gas_cons_*_avg2y; norway_outages_sched_m1,all,Weekly/monthly data forward-filled to daily,40-95% of days unchanged,Do not treat as daily signal; resample or difference weekly,open
+10,LOW,henry_hub; jkm_m1,US/Asian holidays,Carried-forward values (35 / 15 repeated closes),Repeats on non-European holidays,Leave; zero returns on those days are artefacts,open
+11,INFO,cot_ttf_*_net,weekly,net differs from long-short by tiny amounts,Relative error ~1e-8 (float rounding),Ignore,closed
+12,INFO,cot_*,2021-01-13; 2024-05-01; 2025-01-01,Missing COT weeks,Holidays,Forward-fill(maybe),closed
+13,OK,wind/solar vs load factors,all,Implied installed capacity consistent with real fleet growth,Solar 60 GW (2021) -> 117 GW (2025); wind 66 -> 87 GW,None - data internally consistent,closed

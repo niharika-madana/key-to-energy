@@ -1,0 +1,102 @@
+column,lag_days,source
+ttf_m1_open,0,"assumed: day-t session, public by evening"
+ttf_m1_close,0,"A2: settlement of t, public by evening (after shift)"
+ttf_m1_high,0,"assumed: day-t session, public by evening"
+ttf_m1_low,0,"assumed: day-t session, public by evening"
+ttf_m1_volume,0,"assumed: day-t session, public by evening"
+ttf_cal1_open,0,"assumed: day-t session, public by evening"
+ttf_cal1_close,0,"A2: settlement of t, public by evening (after shift)"
+ttf_cal1_high,0,"assumed: day-t session, public by evening"
+ttf_cal1_low,0,"assumed: day-t session, public by evening"
+ttf_cal1_volume,0,"assumed: day-t session, public by evening"
+de_power_m1_open,0,assumed: European settlement before forecast time
+de_power_m1_close,0,assumed: European settlement before forecast time
+de_power_m1_high,0,assumed: European settlement before forecast time
+de_power_m1_low,0,assumed: European settlement before forecast time
+de_power_m1_volume,0,assumed: European settlement before forecast time
+de_power_cal1_open,0,assumed: European settlement before forecast time
+de_power_cal1_close,0,assumed: European settlement before forecast time
+de_power_cal1_high,0,assumed: European settlement before forecast time
+de_power_cal1_low,0,assumed: European settlement before forecast time
+de_power_cal1_volume,0,assumed: European settlement before forecast time
+psv_day_ahead,0,"Remarks: row t = delivery t, traded t-1"
+ttf_day_ahead,0,"Remarks: row t = delivery t, traded t-1"
+c2g_m1_support,0,derived from TTF/coal levels known at t (confirm with KtE)
+c2g_m1_resistance,0,derived from TTF/coal levels known at t (confirm with KtE)
+c2g_cal1_support,0,derived from TTF/coal levels known at t (confirm with KtE)
+c2g_cal1_resistance,0,derived from TTF/coal levels known at t (confirm with KtE)
+cot_ttf_hedge_funds_long,1,"assumed: weekly report, used from the day after release"
+cot_ttf_hedge_funds_short,1,"assumed: weekly report, used from the day after release"
+cot_ttf_hedge_funds_net,1,"assumed: weekly report, used from the day after release"
+cot_ttf_commercial_long,1,"assumed: weekly report, used from the day after release"
+cot_ttf_commercial_short,1,"assumed: weekly report, used from the day after release"
+cot_ttf_commercial_net,1,"assumed: weekly report, used from the day after release"
+cot_ttf_commercial_risk_reducing_long,1,"assumed: weekly report, used from the day after release"
+cot_ttf_commercial_risk_reducing_short,1,"assumed: weekly report, used from the day after release"
+cot_ttf_commercial_risk_reducing_net,1,"assumed: weekly report, used from the day after release"
+cot_ttf_investment_firms_long,1,"assumed: weekly report, used from the day after release"
+cot_ttf_investment_firms_short,1,"assumed: weekly report, used from the day after release"
+cot_ttf_investment_firms_net,1,"assumed: weekly report, used from the day after release"
+cot_ttf_other_financial_long,1,"assumed: weekly report, used from the day after release"
+cot_ttf_other_financial_short,1,"assumed: weekly report, used from the day after release"
+cot_ttf_other_financial_net,1,"assumed: weekly report, used from the day after release"
+cot_ttf_total_long,1,"assumed: weekly report, used from the day after release"
+cot_ttf_total_short,1,"assumed: weekly report, used from the day after release"
+cot_ttf_total_net,1,"assumed: weekly report, used from the day after release"
+cot_eua_hedge_funds_long,1,"assumed: weekly report, used from the day after release"
+cot_eua_hedge_funds_short,1,"assumed: weekly report, used from the day after release"
+cot_eua_hedge_funds_net,1,"assumed: weekly report, used from the day after release"
+cot_eua_commercial_long,1,"assumed: weekly report, used from the day after release"
+cot_eua_commercial_short,1,"assumed: weekly report, used from the day after release"
+cot_eua_commercial_net,1,"assumed: weekly report, used from the day after release"
+cot_eua_commercial_risk_reducing_long,1,"assumed: weekly report, used from the day after release"
+cot_eua_commercial_risk_reducing_short,1,"assumed: weekly report, used from the day after release"
+cot_eua_commercial_risk_reducing_net,1,"assumed: weekly report, used from the day after release"
+cot_eua_investment_firms_long,1,"assumed: weekly report, used from the day after release"
+cot_eua_investment_firms_short,1,"assumed: weekly report, used from the day after release"
+cot_eua_investment_firms_net,1,"assumed: weekly report, used from the day after release"
+cot_eua_other_financial_long,1,"assumed: weekly report, used from the day after release"
+cot_eua_other_financial_short,1,"assumed: weekly report, used from the day after release"
+cot_eua_other_financial_net,1,"assumed: weekly report, used from the day after release"
+cot_eua_compliance_long,1,"assumed: weekly report, used from the day after release"
+cot_eua_compliance_short,1,"assumed: weekly report, used from the day after release"
+cot_eua_compliance_net,1,"assumed: weekly report, used from the day after release"
+cot_eua_total_long,1,"assumed: weekly report, used from the day after release"
+cot_eua_total_short,1,"assumed: weekly report, used from the day after release"
+cot_eua_total_net,1,"assumed: weekly report, used from the day after release"
+ttf_option_premium,1,assumed: option settlement timing unknown
+ttf_implied_vol,1,assumed: option settlement timing unknown
+eua_dec,0,assumed: European settlement before forecast time
+coal_cal1,0,assumed: European settlement before forecast time
+brent_m1,1,settles after European close (US/London afternoon)
+gas_cons_de,2,Remarks: 2-day publication delay
+gas_cons_de_avg2y,0,"calendar normals, known in advance"
+gas_cons_fr,2,Remarks: 2-day publication delay
+gas_cons_fr_avg2y,0,"calendar normals, known in advance"
+load_de,1,Remarks: 1-day publication delay
+load_fr,1,Remarks: 1-day publication delay
+ntc_import_fr,1,assumed: actuals published next day
+ntc_import_scandi,1,assumed: actuals published next day
+temp_de,1,assumed: actuals published next day
+temp_fr,1,assumed: actuals published next day
+temp_de_normal,0,"calendar normals, known in advance"
+temp_fr_normal,0,"calendar normals, known in advance"
+wind_de,1,assumed: actuals published next day
+solar_de,1,assumed: actuals published next day
+hydro_scandi,1,assumed: actuals published next day
+hydro_alpine,1,assumed: actuals published next day
+hydro_scandi_normal,0,"calendar normals, known in advance"
+hydro_alpine_normal,0,"calendar normals, known in advance"
+loadfactor_pv_de,1,assumed: actuals published next day
+loadfactor_wind_de,1,assumed: actuals published next day
+nuclear_fr,1,assumed: actuals published next day
+norway_outages_actual,1,assumed: flow/storage data published next day
+norway_outages_sched_m1,1,assumed: flow/storage data published next day
+norway_import,1,assumed: flow/storage data published next day
+ukbl_interconnector,1,assumed: flow/storage data published next day
+lng_sendout_eu,1,assumed: flow/storage data published next day
+eu_storage,1,assumed: flow/storage data published next day
+jkm_m1,0,"assumed: Asian assessment, morning CET"
+henry_hub,1,settles after European close (US/London afternoon)
+flag_bad_nuclear_fr,1,assumed: actuals published next day
+flag_bad_load_de,1,Remarks: 1-day publication delay
