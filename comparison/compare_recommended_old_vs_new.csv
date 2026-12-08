@@ -1,0 +1,10 @@
+target,h,model,recommended_before,Theil_U_new,Theil_U_old,p_vs_RW_new,p_vs_RW_old,now_beats_RW,now_significant
+de_power_m1,1,AR(1) direct [BIC],AR(1) direct [BIC],0.9965,0.9965,0.1144,0.1144,True,False
+de_power_m1,3,AR(1) iter_zero,AR(1) iter_zero,0.996,0.996,0.3302,0.3302,True,False
+de_power_m1,5,AR(1) iter_zero,AR(1) iter_zero,0.9947,0.9947,0.3319,0.3319,True,False
+eua_dec,1,AR(1) direct [BIC],Random walk,1.0039,1.0039,0.57,0.57,False,False
+eua_dec,3,AR(1) iter_zero,Random walk,1.0034,1.0034,0.6757,0.6757,False,False
+eua_dec,5,AR(1) iter_zero,Random walk,1.0037,1.0037,0.7464,0.7464,False,False
+ttf_m1,1,AR(1) direct [BIC],Random walk,0.9786,1.0108,0.0348,0.6892,True,True
+ttf_m1,3,AR(1) iter_zero,AR(1) iter_zero,0.9895,0.9957,0.0682,0.1612,True,False
+ttf_m1,5,AR(1) iter_zero,AR(1) iter_zero,0.9834,0.9876,0.0175,0.0347,True,True

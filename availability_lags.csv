@@ -100,3 +100,4 @@ jkm_m1,0,"assumed: Asian assessment, morning CET"
 henry_hub,1,settles after European close (US/London afternoon)
 flag_bad_nuclear_fr,1,assumed: actuals published next day
 flag_bad_load_de,1,Remarks: 1-day publication delay
+flag_bad_zero_price,0,our own flag

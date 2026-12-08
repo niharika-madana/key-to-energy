@@ -1,10 +1,10 @@
 target,h,drivers,AR(1) significant,drivers add info (in-sample),no multicollinearity (VIF<5),stable in 2023-24 (CUSUM),beats RW (U<1),significant vs RW (DM<5%),beats pure AR(1),direction > chance (PT<5%),Theil U,MZ slope
 de_power_m1,1,"resid_load_de, d5_norway, nuclear_fr_anom, temp_anom_de",✘,✔,✔,✔,✘,✘,✘,✘,1.025,0.23
-de_power_m1,3,"spark_spread, cot_ttf_hf_net, nuclear_fr_anom, month_sin, roll_in_window",✘,✘,✔,✔,✘,✘,✘,✘,1.013,-0.03
-de_power_m1,5,"spark_spread, ttf_implied_vol, cot_ttf_hf_net, nuclear_fr_anom, roll_in_window",✘,✘,✔,✔,✘,✘,✘,✘,1.088,-0.68
-ttf_m1,1,resid_load_de,✔,✘,✔,✔,✘,✘,✘,✘,1.045,-0.42
-ttf_m1,3,"hydro_alpine_anom, cot_ttf_hf_net, month_sin, nuclear_fr_anom, resid_load_de",✔,✔,✔,✔,✘,✘,✘,✘,1.07,-0.09
-ttf_m1,5,"hydro_alpine_anom, cot_ttf_hf_net, nuclear_fr_anom, month_sin, resid_load_de",✔,✔,✔,✔,✘,✘,✘,✘,1.057,-0.02
+de_power_m1,3,"spark_spread, cot_ttf_hf_net, nuclear_fr_anom, month_sin, roll_in_window",✘,✘,✔,✔,✘,✘,✘,✘,1.015,-0.08
+de_power_m1,5,"spark_spread, ttf_implied_vol, cot_ttf_hf_net, nuclear_fr_anom, roll_in_window",✘,✘,✔,✔,✘,✘,✘,✘,1.101,-0.62
+ttf_m1,1,"ret1_ttf_cal1_close, da_vs_m1_ttf, nuclear_fr_anom, hydro_alpine_anom, d_spark_spread",✔,✘,✔,✔,✔,✘,✘,✔,0.984,0.87
+ttf_m1,3,"hydro_alpine_anom, cot_ttf_hf_net, nuclear_fr_anom, month_sin, d_spark_spread",✔,✘,✔,✔,✘,✘,✘,✘,1.003,0.33
+ttf_m1,5,"hydro_alpine_anom, cot_ttf_hf_net, nuclear_fr_anom, month_sin, resid_load_de",✔,✔,✔,✔,✘,✘,✘,✘,1.057,0.01
 eua_dec,1,"d5_norway, dow",✘,✔,✔,✔,✘,✘,✘,✘,1.024,-0.34
 eua_dec,3,"ret5_coal_cal1, ret5_de_power_cal1_close, ret5_ttf_day_ahead",✘,✘,✔,✘,✔,✘,✔,✘,0.997,0.91
 eua_dec,5,"psv_ttf_spread, vol21_eua_dec, ret5_ttf_day_ahead, ret5_de_power_m1_close, vol21_de_power_m1_close",✘,✔,✔,✘,✘,✘,✘,✘,1.064,-0.21
